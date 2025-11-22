@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "903324607334",
+    "project_id": "learnmfa-mhd",
+    "storage_bucket": "learnmfa-mhd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:903324607334:android:d604be1fb7dbfdb8211ea7",
+        "android_client_info": {
+          "package_name": "com.alaishat.mohammad.learnmfa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADHMT0TZnA1pc3nek4g9Hp_cb0Uddcqtw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
