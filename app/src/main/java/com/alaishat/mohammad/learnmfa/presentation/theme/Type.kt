@@ -1,4 +1,4 @@
-package com.alaishat.mohammad.learnmfa.ui.theme
+package com.alaishat.mohammad.learnmfa.presentation.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

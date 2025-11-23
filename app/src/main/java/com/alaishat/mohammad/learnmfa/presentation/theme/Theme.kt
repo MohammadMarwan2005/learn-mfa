@@ -1,6 +1,5 @@
-package com.alaishat.mohammad.learnmfa.ui.theme
+package com.alaishat.mohammad.learnmfa.presentation.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme

@@ -12,7 +12,20 @@
           "package_name": "com.alaishat.mohammad.learnmfa"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "903324607334-r5su21maum3jig6qgv0nrjhpr75na3ui.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.alaishat.mohammad.learnmfa",
+            "certificate_hash": "251d91ec863096ee77673202e82b55580866c0c3"
+          }
+        },
+        {
+          "client_id": "903324607334-e4voqgdbl1okagnq9k663dh808vl3pru.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyADHMT0TZnA1pc3nek4g9Hp_cb0Uddcqtw"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "903324607334-e4voqgdbl1okagnq9k663dh808vl3pru.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
