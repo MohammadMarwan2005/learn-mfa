@@ -1,7 +1,5 @@
 package com.alaishat.mohammad.learnmfa.domain
 
-import com.alaishat.mohammad.learnmfa.domain.DomainErrorModel
-
 /**
  * Created by Mohammad Al-Aishat on Jan/16/2025.
  * Learn MFA Project.

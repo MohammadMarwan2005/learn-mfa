@@ -69,6 +69,7 @@ dependencies {
     // Credential Manager (latest version 1.5.0)
     implementation(libs.credentials)
     implementation(libs.credentials.play.services.auth)
+    implementation(libs.google.identity.services)
     
     // Networking
     implementation(libs.retrofit)
@@ -80,7 +81,8 @@ dependencies {
     // Coroutines
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.kotlinx.coroutines.core)
-    
+    implementation(libs.googleid)
+
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

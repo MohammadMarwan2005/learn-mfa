@@ -1,5 +1,6 @@
 package com.alaishat.mohammad.learnmfa.domain.repo
 
+import android.app.Activity
 import com.alaishat.mohammad.learnmfa.domain.Resource
 
 /**
@@ -7,5 +8,7 @@ import com.alaishat.mohammad.learnmfa.domain.Resource
  * Learn MFA Project.
  */
 interface AuthRepo {
-    suspend fun signInWithGoogle(): Resource<Unit>
+    suspend fun register(email: String, password: String): Resource<Unit>
+    suspend fun login(email: String, password: String): Resource<Unit>
+    suspend fun signInWithGoogle(activity: Activity): Resource<Unit>
 }
